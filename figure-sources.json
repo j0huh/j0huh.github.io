@@ -1,0 +1,146 @@
+[
+  {
+    "id": "liver-ultrasound",
+    "title": "Image quality improvement of liver ultrasound using unsupervised deep learning",
+    "source": "https://journals.plos.org/plosone/article/figure/image?id=10.1371%2Fjournal.pone.0348137.g003&size=large",
+    "caption": "PLOS One · Fig. 3 (link not independently rendered)"
+  },
+  {
+    "id": "wholistic-langchain",
+    "title": "Wholistic report generation for breast ultrasound using LangChain",
+    "source": "https://arxiv.org/html/2312.03013v1/figure/framework.jpg",
+    "caption": "Related 2023 preprint · Fig. 1"
+  },
+  {
+    "id": "ice-guidance",
+    "title": "AI-driven view guidance system in intra-cardiac echocardiography imaging",
+    "source": "https://arxiv.org/html/2409.16898v3/figure/framework.jpg",
+    "caption": "arXiv · Fig. 2"
+  },
+  {
+    "id": "medical-speech",
+    "title": "Improving medical speech-to-text accuracy using vision-language pre-training models",
+    "source": "https://arxiv.org/html/2303.00091v1/figure/framework.jpg",
+    "caption": "arXiv · Fig. 1"
+  },
+  {
+    "id": "3d-ultrasound",
+    "title": "Tunable image quality control of 3-D ultrasound using switchable CycleGAN",
+    "source": "https://arxiv.org/html/2112.02896v1/figure/volume2.jpg",
+    "caption": "arXiv · Fig. 10"
+  },
+  {
+    "id": "switchable-tunable-beamformer",
+    "title": "Switchable and tunable deep beamformer using adaptive instance normalization for medical ultrasound",
+    "source": "https://arxiv.org/html/2008.13646v2/data_processing_pipeline.png",
+    "caption": "Related preprint · Fig. 1"
+  },
+  {
+    "id": "missing-cone-odt",
+    "title": "Missing cone artifacts removal in ODT using unsupervised deep learning in projection domain",
+    "source": "https://arxiv.org/html/2103.09022v2/figs/fig1_concept.jpg",
+    "caption": "arXiv · Fig. 1"
+  },
+  {
+    "id": "variational-ultrasound",
+    "title": "Variational formulation of unsupervised deep learning for ultrasound image artifact removal",
+    "source": "",
+    "caption": ""
+  },
+  {
+    "id": "adaptive-beamforming",
+    "title": "Adaptive and compressive beamforming using deep learning for medical ultrasound",
+    "source": "https://arxiv.org/html/1907.10257v3/flowchart.png",
+    "caption": "arXiv · Fig. 1"
+  },
+  {
+    "id": "bmode-reconstruction",
+    "title": "Efficient B-mode ultrasound image reconstruction from sub-sampled RF data using deep learning",
+    "source": "https://arxiv.org/html/1712.06096v3/yoon6-1.png",
+    "caption": "arXiv · Fig. 6(a)"
+  },
+  {
+    "id": "ice-pose",
+    "title": "Pose estimation for intra-cardiac echocardiography catheter via AI-based anatomical understanding",
+    "source": "",
+    "caption": ""
+  },
+  {
+    "id": "ice-tip-visibility",
+    "title": "Guidance for intra-cardiac echocardiography manipulation to maintain continuous therapy device tip visibility",
+    "source": "",
+    "caption": ""
+  },
+  {
+    "id": "breast-langchain",
+    "title": "Breast ultrasound report generation using LangChain",
+    "source": "https://arxiv.org/html/2312.03013v1/figure/framework.jpg",
+    "caption": "arXiv · Fig. 1"
+  },
+  {
+    "id": "speech-cyclegan",
+    "title": "Ultrasound image quality control using speech-assisted switchable CycleGAN",
+    "source": "",
+    "caption": ""
+  },
+  {
+    "id": "liver-ultrasound-conference",
+    "title": "Image quality improvement of liver ultrasound using unsupervised deep learning",
+    "source": "",
+    "caption": ""
+  },
+  {
+    "id": "multidomain-artifact",
+    "title": "Multi-domain unpaired ultrasound image artifact removal using a single convolutional neural network",
+    "source": "https://arxiv.org/html/2007.05205v1/figure/concept_v2.jpg",
+    "caption": "Related preprint · Fig. 1"
+  },
+  {
+    "id": "pocus-cyclegan",
+    "title": "Contrast and resolution improvement of POCUS using self-consistent CycleGAN",
+    "source": "",
+    "caption": ""
+  },
+  {
+    "id": "acoustic-shadowing",
+    "title": "Unsupervised learning for acoustic shadowing artifact removal in ultrasound imaging",
+    "source": "",
+    "caption": ""
+  },
+  {
+    "id": "switchable-beamformer",
+    "title": "Switchable deep beamformer for ultrasound imaging using AdaIN",
+    "source": "https://arxiv.org/html/2008.13646v2/data_processing_pipeline.png",
+    "caption": "Related preprint · Fig. 1"
+  },
+  {
+    "id": "accelerated-echo",
+    "title": "Unsupervised deep learning for accelerated high quality echocardiography",
+    "source": "",
+    "caption": ""
+  },
+  {
+    "id": "unsupervised-deconvolution",
+    "title": "Unsupervised deconvolution neural network for high quality ultrasound imaging",
+    "source": "",
+    "caption": ""
+  },
+  {
+    "id": "universal-beamformer",
+    "title": "Deep learning-based universal beamformer for ultrasound imaging",
+    "source": "",
+    "caption": ""
+  },
+  {
+    "id": "plane-wave-compounding",
+    "title": "Universal plane-wave compounding for high quality US imaging using deep learning",
+    "source": "",
+    "caption": ""
+  },
+  {
+    "id": "book-chapter",
+    "title": "Ultrasound image artifact removal using deep neural networks",
+    "source": "",
+    "caption": ""
+  }
+]

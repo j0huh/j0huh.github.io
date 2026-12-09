@@ -1,0 +1,125 @@
+[
+  {
+    "id": "breast-langchain",
+    "kind": "pdf",
+    "url": "https://arxiv.org/pdf/2312.03013v1",
+    "page": 1,
+    "box": [
+      0.07196969696969698,
+      0.07670454545454546,
+      0.946969696969697,
+      0.40625
+    ],
+    "caption": "Fig. 1 \u00b7 arXiv preprint",
+    "aliases": [
+      "wholistic-langchain"
+    ]
+  },
+  {
+    "id": "medical-speech",
+    "kind": "pdf",
+    "url": "https://arxiv.org/pdf/2303.00091v1",
+    "page": 1,
+    "box": [
+      0.07102272727272728,
+      0.07670454545454546,
+      0.9479166666666666,
+      0.3799715909090909
+    ],
+    "caption": "Fig. 1 \u00b7 arXiv preprint",
+    "aliases": []
+  },
+  {
+    "id": "3d-ultrasound",
+    "kind": "pdf",
+    "url": "https://arxiv.org/pdf/2112.02896v1",
+    "page": 10,
+    "box": [
+      0.04924242424242424,
+      0.078125,
+      0.9327651515151515,
+      0.3664772727272727
+    ],
+    "caption": "Fig. 10 \u00b7 arXiv preprint",
+    "aliases": []
+  },
+  {
+    "id": "adaptive-beamforming",
+    "kind": "pdf",
+    "url": "https://arxiv.org/pdf/1907.10257v3",
+    "page": 2,
+    "box": [
+      0.078125,
+      0.07741477272727272,
+      0.9154411764705882,
+      0.2294034090909091
+    ],
+    "caption": "Fig. 1 \u00b7 arXiv preprint",
+    "aliases": []
+  },
+  {
+    "id": "bmode-reconstruction",
+    "kind": "pdf",
+    "url": "https://arxiv.org/pdf/1712.06096v3",
+    "page": 5,
+    "box": [
+      0.09834558823529412,
+      0.06676136363636363,
+      0.9080882352941176,
+      0.3508522727272727
+    ],
+    "caption": "Fig. 6 \u00b7 arXiv preprint",
+    "aliases": []
+  },
+  {
+    "id": "switchable-tunable-beamformer",
+    "kind": "pdf",
+    "url": "https://arxiv.org/pdf/2008.13646v2",
+    "page": 1,
+    "box": [
+      0.0818014705882353,
+      0.0703125,
+      0.9136029411764706,
+      0.23650568181818182
+    ],
+    "caption": "Fig. 1 \u00b7 related arXiv preprint",
+    "aliases": [
+      "switchable-beamformer"
+    ]
+  },
+  {
+    "id": "multidomain-artifact",
+    "kind": "pdf",
+    "url": "https://arxiv.org/pdf/2007.05205v1",
+    "page": 0,
+    "box": [
+      0.5082720588235294,
+      0.21803977272727273,
+      0.9283088235294118,
+      0.4772727272727273
+    ],
+    "caption": "Fig. 1 \u00b7 related arXiv preprint",
+    "aliases": []
+  },
+  {
+    "id": "ice-guidance",
+    "kind": "image",
+    "url": "https://arxiv.org/html/2409.16898v3/figure/framework.jpg",
+    "caption": "Fig. 2 \u00b7 arXiv preprint",
+    "aliases": []
+  },
+  {
+    "id": "missing-cone-odt",
+    "kind": "image",
+    "url": "https://arxiv.org/html/2103.09022v2/figs/fig1_concept.jpg",
+    "caption": "Fig. 1 \u00b7 arXiv preprint (CC BY-NC-SA 4.0)",
+    "aliases": []
+  },
+  {
+    "id": "liver-ultrasound",
+    "kind": "image",
+    "url": "https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0348137.g004&size=large",
+    "caption": "Fig. 4 \u00b7 PLOS One (CC BY)",
+    "aliases": []
+  }
+]
