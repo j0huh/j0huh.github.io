@@ -13,7 +13,7 @@ const PUBLICATIONS = [
     "badge": "arXiv 2026",
     "venue": "arXiv preprint · 2610.05678",
     "image": "oclo-humanoid",
-    "remoteImage": "https://arxiv.org/html/2610.05678v2/cand_11.png",
+    "remoteImage": "",
     "remoteCaption": "",
     "imageCaption": "",
     "url": "https://arxiv.org/abs/2610.05678",
@@ -30,7 +30,7 @@ const PUBLICATIONS = [
     "authors": "Jaeyoung Huh, Joo Hyeok Choi, Eun Sun Lee, Jong Chul Ye, Jeong Eun Lee, Hyun Jeong Park, Byung Ihn Choi",
     "year": 2026,
     "badge": "PLOS ONE 2026 / RSNA 2022"
-    "venue": "PLOS ONE / RSNA"
+    "venue": "PLOS ONE / RSNA",
     "image": "image_quality",
     "remoteCaption": "",
     "imageCaption": "",
