@@ -213,14 +213,13 @@ const PUBLICATIONS = [
     "authors": "Shujaat Khan, Jaeyoung Huh, Jong Chul Ye",
     "year": 2021,
     "badge": "ISBI 2021",
-    "venue": "IEEE ISBI",
-    "image": "accelerated-echo",
+    "image": "high_quality_echo",
     "remoteImage": "",
     "remoteCaption": "",
     "imageCaption": "",
-    "url": "https://scholar.google.com/scholar?q=Unsupervised+deep+learning+for+accelerated+high+quality+echocardiography",
+    "url": "https://ieeexplore.ieee.org/abstract/document/9433770/",
     "links": {
-      "Scholar search": "https://scholar.google.com/scholar?q=Unsupervised+deep+learning+for+accelerated+high+quality+echocardiography"
+      "Paper": "https://ieeexplore.ieee.org/abstract/document/9433770/"
     }
   },
 
@@ -229,15 +228,14 @@ const PUBLICATIONS = [
     "authors": "Shujaat Khan, Jaeyoung Huh, Jong Chul Ye",
     "year": 2021,
     "badge": "TMI 2021",
-    "venue": "IEEE Transactions on Medical Imaging",
-    "image": "switchable-tunable-beamformer",
-    "remoteImage": "https://arxiv.org/html/2008.13646v2/data_processing_pipeline.png",
-    "remoteCaption": "Fig. 1 · related arXiv preprint",
+    "image": "switchable_and_tunable",
+    "remoteImage": "",
+    "remoteCaption": "",
     "imageCaption": "",
-    "url": "https://scholar.google.com/scholar?q=Switchable+and+tunable+deep+beamformer+using+adaptive+instance+normalization+for+medical+ultrasound",
+    "url": "https://ieeexplore.ieee.org/abstract/document/9531610/",
     "links": {
-      "Scholar search": "https://scholar.google.com/scholar?q=Switchable+and+tunable+deep+beamformer+using+adaptive+instance+normalization+for+medical+ultrasound",
-      "Related preprint": "https://arxiv.org/abs/2008.13646"
+      "Paper": "https://ieeexplore.ieee.org/abstract/document/9531610/",
+      "arxiv": "https://arxiv.org/abs/2008.13646"
     }
   },
 
@@ -246,14 +244,13 @@ const PUBLICATIONS = [
     "authors": "Hyungjin Chung, Jaeyoung Huh, Geon Kim, Yong Keun Park, Jong Chul Ye",
     "year": 2021,
     "badge": "TCI 2021",
-    "venue": "IEEE Transactions on Computational Imaging",
-    "image": "missing-cone-odt",
-    "remoteImage": "https://arxiv.org/html/2103.09022v2/figs/fig1_concept.jpg",
-    "remoteCaption": "Fig. 1 · arXiv preprint (CC BY-NC-SA 4.0)",
+    "image": "missing_cone",
+    "remoteImage": "",
+    "remoteCaption": "",
     "imageCaption": "",
-    "url": "https://scholar.google.com/scholar?q=Missing+cone+artifacts+removal+in+ODT+using+unsupervised+deep+learning+in+projection+domain",
+    "url": "https://ieeexplore.ieee.org/abstract/document/9495275/",
     "links": {
-      "Scholar search": "https://scholar.google.com/scholar?q=Missing+cone+artifacts+removal+in+ODT+using+unsupervised+deep+learning+in+projection+domain",
+      "Paper": "https://ieeexplore.ieee.org/abstract/document/9495275/",
       "arXiv": "https://arxiv.org/abs/2103.09022"
     }
   },
@@ -263,15 +260,14 @@ const PUBLICATIONS = [
     "authors": "Shujaat Khan, Jaeyoung Huh, Jong Chul Ye",
     "year": 2021,
     "badge": "TUFFC 2021",
-    "venue": "IEEE Transactions on Ultrasonics, Ferroelectrics, and Frequency Control",
-    "image": "variational-ultrasound",
+    "image": "variational_formulation",
     "remoteImage": "",
     "remoteCaption": "",
     "imageCaption": "",
-    "url": "https://scholar.google.com/scholar?q=Variational+formulation+of+unsupervised+deep+learning+for+ultrasound+image+artifact+removal",
+    "url": "https://ieeexplore.ieee.org/abstract/document/9343881/",
     "links": {
-      "Scholar search": "https://scholar.google.com/scholar?q=Variational+formulation+of+unsupervised+deep+learning+for+ultrasound+image+artifact+removal",
-      "Related preprint": "https://arxiv.org/abs/2006.14773"
+      "Paper": "https://ieeexplore.ieee.org/abstract/document/9343881/",
+      "arxiv": "https://arxiv.org/abs/2006.14773"
     }
   },
 
@@ -280,14 +276,13 @@ const PUBLICATIONS = [
     "authors": "Shujaat Khan, Jaeyoung Huh, Jong Chul Ye",
     "year": 2020,
     "badge": "IUS 2020",
-    "venue": "IEEE IUS",
-    "image": "unsupervised-deconvolution",
+    "image": "unsupervised_deconv",
     "remoteImage": "",
     "remoteCaption": "",
     "imageCaption": "",
-    "url": "https://scholar.google.com/scholar?q=Unsupervised+deconvolution+neural+network+for+high+quality+ultrasound+imaging",
+    "url": "https://ieeexplore.ieee.org/abstract/document/9251418",
     "links": {
-      "Scholar search": "https://scholar.google.com/scholar?q=Unsupervised+deconvolution+neural+network+for+high+quality+ultrasound+imaging"
+      "Paper": "https://ieeexplore.ieee.org/abstract/document/9251418"
     }
   },
 
@@ -296,16 +291,14 @@ const PUBLICATIONS = [
     "authors": "Shujaat Khan, Jaeyoung Huh, Jong Chul Ye",
     "year": 2020,
     "badge": "TUFFC 2020",
-    "venue": "IEEE Transactions on Ultrasonics, Ferroelectrics, and Frequency Control",
-    "image": "adaptive-beamforming",
-    "remoteImage": "https://arxiv.org/html/1907.10257v3/flowchart.png",
-    "remoteCaption": "Fig. 1 · arXiv preprint",
+    "image": "adaptive_and_compressive",
+    "remoteImage": "",
+    "remoteCaption": "",
     "imageCaption": "",
-    "url": "https://scholar.google.com/scholar?q=Adaptive+and+compressive+beamforming+using+deep+learning+for+medical+ultrasound",
+    "url": "https://ieeexplore.ieee.org/abstract/document/9025198",
     "links": {
-      "Scholar search": "https://scholar.google.com/scholar?q=Adaptive+and+compressive+beamforming+using+deep+learning+for+medical+ultrasound",
+      "Paper": "https://ieeexplore.ieee.org/abstract/document/9025198",
       "arXiv": "https://arxiv.org/abs/1907.10257",
-      "Earlier preprint": "https://arxiv.org/abs/1901.01706"
     }
   },
 
@@ -314,14 +307,13 @@ const PUBLICATIONS = [
     "authors": "Shujaat Khan, Jaeyoung Huh, Jong Chul Ye",
     "year": 2019,
     "badge": "MICCAI 2019",
-    "venue": "MICCAI",
-    "image": "universal-beamformer",
+    "image": "universal_beamformer",
     "remoteImage": "",
     "remoteCaption": "",
     "imageCaption": "",
-    "url": "https://scholar.google.com/scholar?q=Deep+learning-based+universal+beamformer+for+ultrasound+imaging",
+    "url": "https://link.springer.com/chapter/10.1007/978-3-030-32254-0_69",
     "links": {
-      "Scholar search": "https://scholar.google.com/scholar?q=Deep+learning-based+universal+beamformer+for+ultrasound+imaging",
+      "Paper": "https://link.springer.com/chapter/10.1007/978-3-030-32254-0_69",
       "arXiv": "https://arxiv.org/abs/1904.02843"
     }
   },
@@ -331,14 +323,13 @@ const PUBLICATIONS = [
     "authors": "Shujaat Khan, Jaeyoung Huh, Jong Chul Ye",
     "year": 2019,
     "badge": "IUS 2019",
-    "venue": "IEEE IUS",
-    "image": "plane-wave-compounding",
+    "image": "universal_planewave",
     "remoteImage": "",
     "remoteCaption": "",
     "imageCaption": "",
-    "url": "https://scholar.google.com/scholar?q=Universal+plane-wave+compounding+for+high+quality+US+imaging+using+deep+learning",
+    "url": "https://ieeexplore.ieee.org/abstract/document/8925679",
     "links": {
-      "Scholar search": "https://scholar.google.com/scholar?q=Universal+plane-wave+compounding+for+high+quality+US+imaging+using+deep+learning"
+      "Paper": "https://ieeexplore.ieee.org/abstract/document/8925679"
     }
   },
 
@@ -347,14 +338,13 @@ const PUBLICATIONS = [
     "authors": "Yeo Hun Yoon, Shujaat Khan, Jaeyoung Huh, Jong Chul Ye",
     "year": 2018,
     "badge": "TMI 2018",
-    "venue": "IEEE Transactions on Medical Imaging",
-    "image": "bmode-reconstruction",
+    "image": "efficient_bmode",
     "remoteImage": "",
-    "remoteCaption": "Fig. 6 · arXiv preprint",
+    "remoteCaption": "",
     "imageCaption": "",
-    "url": "https://scholar.google.com/scholar?q=Efficient+B-mode+ultrasound+image+reconstruction+from+sub-sampled+RF+data+using+deep+learning",
+    "url": "https://ieeexplore.ieee.org/abstract/document/8432500",
     "links": {
-      "Scholar search": "https://scholar.google.com/scholar?q=Efficient+B-mode+ultrasound+image+reconstruction+from+sub-sampled+RF+data+using+deep+learning",
+      "Paper": "https://ieeexplore.ieee.org/abstract/document/8432500",
       "arXiv": "https://arxiv.org/abs/1712.06096"
     }
   }
