@@ -29,10 +29,10 @@ const PUBLICATIONS = [
     "title": "Image quality improvement of liver ultrasound using unsupervised deep learning",
     "authors": "Jaeyoung Huh, Joo Hyeok Choi, Eun Sun Lee, Jong Chul Ye, Jeong Eun Lee, Hyun Jeong Park, Byung Ihn Choi",
     "year": 2026,
-    "badge": "PLOS ONE 2026",
-    "venue": "PLOS ONE",
+    "badge": "PLOS ONE 2026", "RSNA 2022"
+    "venue": "PLOS ONE", "RSNA"
     "image": "image_quality",
-    "remoteCaption": "Fig. 4 · PLOS One (CC BY)",
+    "remoteCaption": "",
     "imageCaption": "",
     "url": "https://doi.org/10.1371/journal.pone.0348137",
     "links": {
@@ -105,23 +105,6 @@ const PUBLICATIONS = [
     "links": {
       "Paper": "https://pubmed.ncbi.nlm.nih.gov/40031163/",
       "arXiv": "https://arxiv.org/abs/2409.16898"
-    }
-  },
-
-  {
-    "title": "Breast ultrasound report generation using LangChain",
-    "authors": "Jaeyoung Huh, Hyun Jeong Park, Jong Chul Ye",
-    "year": 2024,
-    "badge": "EI 2024",
-    "venue": "Machine Learning for Scientific Imaging, Electronic Imaging",
-    "image": "breast-langchain",
-    "remoteImage": "https://arxiv.org/html/2312.03013v1/figure/framework.jpg",
-    "remoteCaption": "Fig. 1 · arXiv preprint",
-    "imageCaption": "",
-    "url": "https://scholar.google.com/scholar?q=Breast+ultrasound+report+generation+using+LangChain",
-    "links": {
-      "Scholar search": "https://scholar.google.com/scholar?q=Breast+ultrasound+report+generation+using+LangChain",
-      "arXiv": "https://arxiv.org/abs/2312.03013"
     }
   },
 
