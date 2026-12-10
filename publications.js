@@ -46,9 +46,9 @@ const PUBLICATIONS = [
     "year": 2026,
     "badge": "CMIG 2026",
     "venue": "Computerized Medical Imaging and Graphics",
-    "image": "wholistic-langchain",
+    "image": "wholistic_report",
     "remoteImage": "https://arxiv.org/html/2312.03013v1/figure/framework.jpg",
-    "remoteCaption": "Related preprint · Fig. 1 · arXiv preprint",
+    "remoteCaption": "",
     "imageCaption": "",
     "url": "https://doi.org/10.1016/j.compmedimag.2025.102697",
     "links": {
