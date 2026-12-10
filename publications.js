@@ -11,15 +11,13 @@ const PUBLICATIONS = [
     "authors": "Seungho Yeom, Zhenyu Wu, Jaeyoung Huh, Diego Williams, Yuheng Zhi, Soofiyan Atar, Michael Yip",
     "year": 2026,
     "badge": "arXiv 2026",
-    "venue": "arXiv preprint · 2610.05678",
     "image": "dataset_free",
     "remoteImage": "",
     "remoteCaption": "",
     "imageCaption": "",
     "url": "https://arxiv.org/abs/2610.05678",
     "links": {
-      "arXiv": "https://arxiv.org/abs/2610.05678",
-      "PDF": "https://arxiv.org/pdf/2610.05678",
+      "Paper": "https://arxiv.org/abs/2610.05678",
       "Project page": "https://oclo-humanoid.github.io/"
     },
     "preprint": true
@@ -30,7 +28,6 @@ const PUBLICATIONS = [
     "authors": "Jaeyoung Huh, Joo Hyeok Choi, Eun Sun Lee, Jong Chul Ye, Jeong Eun Lee, Hyun Jeong Park, Byung Ihn Choi",
     "year": 2026,
     "badge": "PLOS ONE 2026 / RSNA 2022",
-    "venue": "PLOS ONE / RSNA",
     "image": "image_quality",
     "remoteCaption": "",
     "imageCaption": "",
@@ -45,7 +42,6 @@ const PUBLICATIONS = [
     "authors": "Jaeyoung Huh, Hye Shin Ahn, Hyun Jeong Park, Jong Chul Ye",
     "year": 2026,
     "badge": "CMIG 2026",
-    "venue": "Computerized Medical Imaging and Graphics",
     "image": "wholistic_report",
     "remoteImage": "",
     "remoteCaption": "",
@@ -53,7 +49,7 @@ const PUBLICATIONS = [
     "url": "https://doi.org/10.1016/j.compmedimag.2025.102697",
     "links": {
       "Paper": "https://doi.org/10.1016/j.compmedimag.2025.102697",
-      "Related preprint": "https://arxiv.org/abs/2312.03013"
+      "arxiv": "https://arxiv.org/abs/2312.03013"
     }
   },
 
@@ -62,15 +58,13 @@ const PUBLICATIONS = [
     "authors": "Jaeyoung Huh, Ankur Kapoor, Young-Ho Kim",
     "year": 2025,
     "badge": "HSMR 2025",
-    "venue": "Hamlyn Symposium on Medical Robotics",
-    "image": "ice-pose",
-    "remoteImage": "https://arxiv.org/html/2505.07851v1/images/dataset.jpg",
-    "remoteCaption": "Fig. 1 · arXiv preprint",
+    "image": "pose_estimation",
+    "remoteImage": "",
+    "remoteCaption": "",
     "imageCaption": "",
     "url": "https://scholar.google.com/scholar?q=Pose+estimation+for+intra-cardiac+echocardiography+catheter+via+AI-based+anatomical+understanding",
     "links": {
-      "Scholar search": "https://scholar.google.com/scholar?q=Pose+estimation+for+intra-cardiac+echocardiography+catheter+via+AI-based+anatomical+understanding",
-      "arXiv": "https://arxiv.org/abs/2505.07851"
+      "Paper": "https://arxiv.org/abs/2505.07851"
     }
   },
 
@@ -79,15 +73,13 @@ const PUBLICATIONS = [
     "authors": "Jaeyoung Huh, Ankur Kapoor, Young-Ho Kim",
     "year": 2025,
     "badge": "HSMR 2025",
-    "venue": "Hamlyn Symposium on Medical Robotics",
-    "image": "ice-tip-visibility",
-    "remoteImage": "https://arxiv.org/html/2505.05518v1/images/network.jpg",
-    "remoteCaption": "Fig. 1 · arXiv preprint",
+    "image": "guidance_for",
+    "remoteImage": "",
+    "remoteCaption": "",
     "imageCaption": "",
     "url": "https://scholar.google.com/scholar?q=Guidance+for+intra-cardiac+echocardiography+manipulation+to+maintain+continuous+therapy+device+tip+visibility",
     "links": {
-      "Scholar search": "https://scholar.google.com/scholar?q=Guidance+for+intra-cardiac+echocardiography+manipulation+to+maintain+continuous+therapy+device+tip+visibility",
-      "arXiv": "https://arxiv.org/abs/2505.05518"
+      "Paper": "https://arxiv.org/abs/2505.05518"
     }
   },
 
@@ -96,15 +88,14 @@ const PUBLICATIONS = [
     "authors": "Jaeyoung Huh, Paul Klein, Gareth Funka-Lea, Puneet Sharma, Ankur Kapoor, Young-Ho Kim",
     "year": 2025,
     "badge": "TBME 2025",
-    "venue": "IEEE Transactions on Biomedical Engineering",
-    "image": "ice-guidance",
-    "remoteImage": "https://arxiv.org/html/2409.16898v3/figure/framework.jpg",
-    "remoteCaption": "Fig. 2 · arXiv preprint",
+    "image": "ai_driven",
+    "remoteImage": "",
+    "remoteCaption": "",
     "imageCaption": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/40031163/",
+    "url": "https://ieeexplore.ieee.org/document/10852173/",
     "links": {
-      "Paper": "https://pubmed.ncbi.nlm.nih.gov/40031163/",
-      "arXiv": "https://arxiv.org/abs/2409.16898"
+      "Paper": "https://ieeexplore.ieee.org/document/10852173/",
+      "arxiv": "https://arxiv.org/abs/2409.16898"
     }
   },
 
@@ -113,15 +104,14 @@ const PUBLICATIONS = [
     "authors": "Jaeyoung Huh, Sangjoon Park, Jeong Eun Lee, Jong Chul Ye",
     "year": 2024,
     "badge": "JBHI 2024",
-    "venue": "IEEE Journal of Biomedical and Health Informatics",
-    "image": "medical-speech",
-    "remoteImage": "https://arxiv.org/html/2303.00091v1/figure/framework.jpg",
-    "remoteCaption": "Fig. 1 · arXiv preprint",
+    "image": "improving_medical",
+    "remoteImage": "",
+    "remoteCaption": "",
     "imageCaption": "",
     "url": "https://ieeexplore.ieee.org/document/10372102/",
     "links": {
       "Paper": "https://ieeexplore.ieee.org/document/10372102/",
-      "arXiv": "https://arxiv.org/abs/2303.00091"
+      "arxiv": "https://arxiv.org/abs/2303.00091"
     }
   },
 
@@ -130,14 +120,13 @@ const PUBLICATIONS = [
     "authors": "Jaeyoung Huh, Shujaat Khan, Eun Sun Lee, Jong Chul Ye",
     "year": 2023,
     "badge": "ICASSP 2023",
-    "venue": "IEEE ICASSP",
-    "image": "speech-cyclegan",
+    "image": "ultrasound_image",
     "remoteImage": "",
     "remoteCaption": "",
     "imageCaption": "",
-    "url": "https://scholar.google.com/scholar?q=Ultrasound+image+quality+control+using+speech-assisted+switchable+CycleGAN",
+    "url": "https://ieeexplore.ieee.org/abstract/document/10096342",
     "links": {
-      "Scholar search": "https://scholar.google.com/scholar?q=Ultrasound+image+quality+control+using+speech-assisted+switchable+CycleGAN"
+      "Paper": "https://ieeexplore.ieee.org/abstract/document/10096342"
     }
   },
 
@@ -146,31 +135,14 @@ const PUBLICATIONS = [
     "authors": "Jaeyoung Huh, Shujaat Khan, Sungjin Choi, Dongkuk Shin, Jeong Eun Lee, Eun Sun Lee, Jong Chul Ye",
     "year": 2023,
     "badge": "MedIA 2023",
-    "venue": "Medical Image Analysis",
-    "image": "3d-ultrasound",
-    "remoteImage": "https://arxiv.org/html/2112.02896v1/figure/volume2.jpg",
-    "remoteCaption": "Fig. 10 · arXiv preprint",
-    "imageCaption": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/36327653/",
-    "links": {
-      "Paper": "https://pubmed.ncbi.nlm.nih.gov/36327653/",
-      "arXiv": "https://arxiv.org/abs/2112.02896"
-    }
-  },
-
-  {
-    "title": "Image quality improvement of liver ultrasound using unsupervised deep learning",
-    "authors": "Jaeyoung Huh, Joo Hyeok Choi, Eun Sun Lee, Jong Chul Ye, Jeong Eun Lee, Hyun Jeong Park, Byung Ihn Choi",
-    "year": 2022,
-    "badge": "RSNA 2022",
-    "venue": "RSNA",
-    "image": "liver-ultrasound-conference",
+    "image": "tunable_image",
     "remoteImage": "",
     "remoteCaption": "",
     "imageCaption": "",
-    "url": "https://scholar.google.com/scholar?q=Image+quality+improvement+of+liver+ultrasound+using+unsupervised+deep+learning",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1361841522002791?via%3Dihub/",
     "links": {
-      "Scholar search": "https://scholar.google.com/scholar?q=Image+quality+improvement+of+liver+ultrasound+using+unsupervised+deep+learning"
+      "Paper": "https://www.sciencedirect.com/science/article/pii/S1361841522002791?via%3Dihub/",
+      "arxiv": "https://arxiv.org/abs/2112.02896"
     }
   },
 
@@ -179,14 +151,13 @@ const PUBLICATIONS = [
     "authors": "Jaeyoung Huh, Shujaat Khan, Jong Chul Ye",
     "year": 2022,
     "badge": "ICASSP 2022",
-    "venue": "IEEE ICASSP",
-    "image": "multidomain-artifact",
-    "remoteImage": "https://arxiv.org/html/2007.05205v1/figure/concept_v2.jpg",
-    "remoteCaption": "Fig. 1 · related arXiv preprint",
+    "image": "multi_domain",
+    "remoteImage": "",
+    "remoteCaption": "",
     "imageCaption": "",
-    "url": "https://scholar.google.com/scholar?q=Multi-domain+unpaired+ultrasound+image+artifact+removal+using+a+single+convolutional+neural+network",
+    "url": "https://ieeexplore.ieee.org/abstract/document/9747401/",
     "links": {
-      "Scholar search": "https://scholar.google.com/scholar?q=Multi-domain+unpaired+ultrasound+image+artifact+removal+using+a+single+convolutional+neural+network",
+      "Paper": "https://ieeexplore.ieee.org/abstract/document/9747401/",
       "arXiv": "https://arxiv.org/abs/2007.05205"
     }
   },
@@ -195,15 +166,14 @@ const PUBLICATIONS = [
     "title": "Contrast and resolution improvement of POCUS using self-consistent CycleGAN",
     "authors": "Shujaat Khan, Jaeyoung Huh, Jong Chul Ye",
     "year": 2021,
-    "badge": "DART & FAIR 2021",
-    "venue": "DART & FAIR",
-    "image": "pocus-cyclegan",
+    "badge": "MICCAI workshop 2021",
+    "image": "contrast_and_resolution",
     "remoteImage": "",
     "remoteCaption": "",
     "imageCaption": "",
-    "url": "https://scholar.google.com/scholar?q=Contrast+and+resolution+improvement+of+POCUS+using+self-consistent+CycleGAN",
+    "url": "https://link.springer.com/chapter/10.1007/978-3-030-87722-4_15",
     "links": {
-      "Scholar search": "https://scholar.google.com/scholar?q=Contrast+and+resolution+improvement+of+POCUS+using+self-consistent+CycleGAN"
+      "Paper": "https://link.springer.com/chapter/10.1007/978-3-030-87722-4_15"
     }
   },
 
@@ -212,14 +182,13 @@ const PUBLICATIONS = [
     "authors": "Jaeyoung Huh, Shujaat Khan, Jong Chul Ye",
     "year": 2021,
     "badge": "IUS 2021",
-    "venue": "IEEE IUS",
-    "image": "acoustic-shadowing",
+    "image": "unsupervised_learning_shadowing",
     "remoteImage": "",
     "remoteCaption": "",
     "imageCaption": "",
-    "url": "https://scholar.google.com/scholar?q=Unsupervised+learning+for+acoustic+shadowing+artifact+removal+in+ultrasound+imaging",
+    "url": "https://ieeexplore.ieee.org/abstract/document/9593451/",
     "links": {
-      "Scholar search": "https://scholar.google.com/scholar?q=Unsupervised+learning+for+acoustic+shadowing+artifact+removal+in+ultrasound+imaging"
+      "Paper": "https://ieeexplore.ieee.org/abstract/document/9593451/"
     }
   },
 
@@ -228,14 +197,13 @@ const PUBLICATIONS = [
     "authors": "Shujaat Khan, Jaeyoung Huh, Jong Chul Ye",
     "year": 2021,
     "badge": "ISBI 2021",
-    "venue": "IEEE ISBI",
-    "image": "switchable-beamformer",
-    "remoteImage": "https://arxiv.org/html/2008.13646v2/data_processing_pipeline.png",
-    "remoteCaption": "Fig. 1 · related arXiv preprint",
+    "image": "swichable_deep_beamformer",
+    "remoteImage": "",
+    "remoteCaption": "",
     "imageCaption": "",
-    "url": "https://scholar.google.com/scholar?q=Switchable+deep+beamformer+for+ultrasound+imaging+using+AdaIN",
+    "url": "https://ieeexplore.ieee.org/abstract/document/9433757",
     "links": {
-      "Scholar search": "https://scholar.google.com/scholar?q=Switchable+deep+beamformer+for+ultrasound+imaging+using+AdaIN",
+      "Paper": "https://ieeexplore.ieee.org/abstract/document/9433757",
       "arXiv": "https://arxiv.org/abs/2008.13646"
     }
   },
