@@ -577,6 +577,18 @@ button {
     gap:5px
   }
 }
+   .cover-label {
+    color: #B8860B;
+    font-size: 13px;
+    font-weight: 700;
+    margin-left: 5px;
+}
+
+@media (prefers-color-scheme: dark) {
+    .cover-label {
+        color: #FFD700;
+    }
+}
   </style>
  </head>
  <body>
@@ -1242,8 +1254,16 @@ function renderPaper(paper) {
   }
   const venue = element('div', 'venue');
   const badge = element('span', 'venue-badge', paper.badge);
-  badge.title = paper.venue;
-  venue.append(badge, document.createTextNode(paper.venue));
+  badge.title = paper.venue || "";
+  venue.append(badge);
+  
+  if (paper.venue) {
+      venue.append(document.createTextNode(paper.venue));
+  }
+  
+  if (paper.cover) {
+      venue.append(element('span', 'cover-label', '★ Selected as Cover'));
+  }
   const links = element('div', 'paper-links');
   for (const [label, href] of Object.entries(paper.links)) {
     if (href) links.append(link(label + ' ↗', href));
