@@ -743,6 +743,7 @@ button {
      </a>
     </div>
     <div id="publication-list">
+     <p id="publication-status" class="sub">Loading publications… If this remains visible, check that publications.js is uploaded next to index.html.</p>
      <noscript>
       Please enable JavaScript to view publications.
      </noscript>
@@ -871,6 +872,8 @@ function renderPaper(paper) {
     let i = 0;
     function next() {
       if (i >= choices.length) {
+        placeholder.querySelector('span').textContent = paper.image ? 'Missing image: ' + paper.image : 'Figure to be added';
+        console.warn('No image loaded for:', paper.title, choices.map(item => item.url));
         img.hidden = true;
         img.removeAttribute('src');
         return;
@@ -900,9 +903,9 @@ function renderPaper(paper) {
     }
     next();
   }
-  if ('IntersectionObserver' in window) observer.observe(figure);
-  else loadImage();
   figure.loadImage = loadImage;
+  if (observer) observer.observe(figure);
+  else loadImage();
 }
 
 const observer = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
@@ -917,10 +920,16 @@ const observer = 'IntersectionObserver' in window ? new IntersectionObserver(ent
 document.querySelector('#close-figure').addEventListener('click', () => dlg.close());
 dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 
-if (typeof PUBLICATIONS !== 'undefined') {
+const publicationStatus = document.querySelector('#publication-status');
+try {
+  if (typeof PUBLICATIONS === 'undefined' || !Array.isArray(PUBLICATIONS)) {
+    throw new Error('Check publications.js: file missing or JavaScript syntax error.');
+  }
   [...PUBLICATIONS].sort((a, b) => b.year - a.year).forEach(renderPaper);
-} else {
-  list.append(element('p', 'sub', 'Publication data could not be loaded. Please upload publications.js alongside index.html.'));
+  publicationStatus.remove();
+} catch (error) {
+  publicationStatus.textContent = 'Publication data could not be loaded. ' + error.message;
+  console.error(error);
 }
   </script>
  </body>
