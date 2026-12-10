@@ -29,8 +29,8 @@ const PUBLICATIONS = [
     "title": "Image quality improvement of liver ultrasound using unsupervised deep learning",
     "authors": "Jaeyoung Huh, Joo Hyeok Choi, Eun Sun Lee, Jong Chul Ye, Jeong Eun Lee, Hyun Jeong Park, Byung Ihn Choi",
     "year": 2026,
-    "badge": "PLOS ONE 2026", "RSNA 2022"
-    "venue": "PLOS ONE", "RSNA"
+    "badge": "PLOS ONE 2026 / RSNA 2022"
+    "venue": "PLOS ONE / RSNA"
     "image": "image_quality",
     "remoteCaption": "",
     "imageCaption": "",
