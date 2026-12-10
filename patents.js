@@ -1,10 +1,5 @@
-// Edit this file to add, remove, or update patents.
-// One entry per invention; list country-specific records together in links.
-// year: grant year (latest grant if several), or publication year for applications.
-// status: "Granted" or "Published application".
-// organization: research affiliation; not a legal ownership statement.
-// Entries are sorted by year automatically. Keep quotes and commas.
-
+// One entry per invention. Year is grant, publication, or (if only filing is verified) filing year.
+// Filed (grant status unverified) does not imply a pending or granted patent.
 const PATENTS = [
   {
     "title": "Ultrasound Imaging Catheter Pose Estimation via Anatomy",
@@ -26,6 +21,16 @@ const PATENTS = [
     "organization": "Siemens Healthineers",
     "links": {
       "US20260224192A1": "https://patents.justia.com/patent/20260224192"
+    }
+  },
+  {
+    "title": "Device and Method for Improving Medical Speech-to-Text Accuracy with Vision-Language Pre-training Model",
+    "inventors": "Jong Chul Ye, Jaeyoung Huh, Sangjoon Park, Jeong Eun Lee",
+    "year": 2026,
+    "status": "Granted",
+    "organization": "KAIST",
+    "links": {
+      "KR 10-2962223 (STAR Library)": "https://starlibrary.org/research/searchAll?searchAllName=Medical"
     }
   },
   {
@@ -56,6 +61,16 @@ const PATENTS = [
     "organization": "KAIST",
     "links": {
       "KR102590613B1": "https://patents.google.com/patent/KR102590613B1/en"
+    }
+  },
+  {
+    "title": "Device and Method for Ultrasound Image Quality Control Using Speech-Assisted Switchable CycleGAN",
+    "inventors": "Jong Chul Ye, Eun Sun Lee, Jaeyoung Huh, Shujaat Khan",
+    "year": 2023,
+    "status": "Filed (grant status unverified)",
+    "organization": "KAIST",
+    "links": {
+      "KR application 10-2023-0104079": "https://k-knowledge.kr/srch/read.jsp?id=268952047"
     }
   },
   {
