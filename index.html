@@ -1294,6 +1294,11 @@ function renderPaper(paper) {
   if (paper.cover) {
       venue.append(element('span', 'cover-label', '★ Selected as Cover'));
   }
+  if (Array.isArray(paper.awards)) {
+     for (const award of paper.awards) {
+         venue.append(element('span', 'cover-label', '★ ' + award));
+     }
+  }
   const links = element('div', 'paper-links');
   for (const [label, href] of Object.entries(paper.links)) {
     if (href) links.append(link(label + ' ↗', href));
