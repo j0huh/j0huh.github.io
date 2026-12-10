@@ -1195,7 +1195,6 @@ const BACKUP_PUBLICATIONS = [
 ];
 
   </script>
-  <script src="./publications.js?v=20261210-recovery"></script>
   <script>
    // Publication rendering. Usually you do not need to edit this code.
 const list = document.querySelector('#publication-list');
@@ -1317,17 +1316,31 @@ document.querySelector('#close-figure').addEventListener('click', () => dlg.clos
 dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 
 const publicationStatus = document.querySelector('#publication-status');
+function renderPublications() {
 try {
   const valid = data => Array.isArray(data) && data.every(p => p && typeof p.title === 'string' && typeof p.authors === 'string' && typeof p.image !== 'object' && (!p.image || typeof p.image === 'string') && p.links && typeof p.links === 'object');
   const external = typeof PUBLICATIONS !== 'undefined' && valid(PUBLICATIONS);
   const data = external ? PUBLICATIONS : BACKUP_PUBLICATIONS;
   if (!external) console.warn('publications.js unavailable or invalid; displaying built-in backup. Check Network and Console.');
   [...data].sort((a, b) => b.year - a.year).forEach(renderPaper);
-  publicationStatus.remove();
+  if (external) {
+    publicationStatus.remove();
+    console.info('Publication data source: publications.js', data.map(p => ({title: p.title, image: p.image})));
+  } else {
+    publicationStatus.textContent = 'Warning: publications.js is missing or contains an error. Showing backup publications. Recent edits are not applied.';
+    publicationStatus.style.cssText = 'padding:12px;border:1px solid #b87932;border-radius:5px;';
+  }
 } catch (error) {
   publicationStatus.textContent = 'Publication data could not be loaded. ' + error.message;
   console.error(error);
 }
+}
+// Request a fresh data file on each page load, not a cached version.
+const publicationScript = document.createElement('script');
+publicationScript.src = './publications.js?v=' + Date.now();
+publicationScript.onload = renderPublications;
+publicationScript.onerror = renderPublications;
+document.head.appendChild(publicationScript);
   </script>
  </body>
 </html>
