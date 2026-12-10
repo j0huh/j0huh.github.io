@@ -14,7 +14,7 @@ const PUBLICATIONS = [
     "venue": "arXiv preprint · 2610.05678",
     "image": "oclo-humanoid",
     "remoteImage": "https://arxiv.org/html/2610.05678v2/cand_11.png",
-    "remoteCaption": "Fig. 1 · arXiv preprint",
+    "remoteCaption": "",
     "imageCaption": "",
     "url": "https://arxiv.org/abs/2610.05678",
     "links": {
@@ -31,8 +31,7 @@ const PUBLICATIONS = [
     "year": 2026,
     "badge": "PLOS ONE 2026",
     "venue": "PLOS ONE",
-    "image": "liver-ultrasound",
-    "remoteImage": "https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0348137.g004&size=large",
+    "image": "image_quality",
     "remoteCaption": "Fig. 4 · PLOS One (CC BY)",
     "imageCaption": "",
     "url": "https://doi.org/10.1371/journal.pone.0348137",
