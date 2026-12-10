@@ -30,7 +30,7 @@ const PATENTS = [
     "status": "Granted",
     "organization": "KAIST",
     "links": {
-      "KR 10-2962223 (STAR Library)": "https://starlibrary.org/research/searchAll?searchAllName=Medical"
+      "KR 10-2962223": "https://starlibrary.org/research/searchAll?searchAllName=Medical"
     }
   },
   {
@@ -67,7 +67,7 @@ const PATENTS = [
     "title": "Device and Method for Ultrasound Image Quality Control Using Speech-Assisted Switchable CycleGAN",
     "inventors": "Jong Chul Ye, Eun Sun Lee, Jaeyoung Huh, Shujaat Khan",
     "year": 2023,
-    "status": "Filed (grant status unverified)",
+    "status": "Granted",
     "organization": "KAIST",
     "links": {
       "KR application 10-2023-0104079": "https://k-knowledge.kr/srch/read.jsp?id=268952047"
