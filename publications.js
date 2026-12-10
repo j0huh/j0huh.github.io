@@ -12,6 +12,10 @@ const PUBLICATIONS = [
     "year": 2026,
     "badge": "arXiv 2026",
     "venue": "",
+    "awards": [
+        "IROS Workshop Best Paper Award",
+        "CoRL Workshop Spotlight Talk"
+    ],
     "image": "dataset_free",
     "remoteImage": "",
     "remoteCaption": "",
