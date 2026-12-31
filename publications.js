@@ -43,6 +43,24 @@ const PUBLICATIONS = [
   },
 
   {
+    "title": "Autonomous Intracardiac Echocardiography View Acquisition by Closed-loop Robotic Control from Catheter-tip Ultrasound",
+    "authors": "Jaeyoung Huh, Young-Ho Kim, Ankur Kapoor, Puneet Sharma, Dorin Comaniciu",
+    "year": 2026,
+    "badge": "arXiv 2026",
+    "venue": "",
+    "image": "autonomous-ice-view-acquisition.webp",
+    "remoteImage": "",
+    "remoteCaption": "",
+    "imageCaption": "",
+    "url": "https://arxiv.org/abs/2612.23042",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2612.23042",
+      "PDF": "https://arxiv.org/pdf/2612.23042"
+    },
+    "preprint": true
+  },
+
+  {
     "title": "Image quality improvement of liver ultrasound using unsupervised deep learning",
     "authors": "Jaeyoung Huh, Joo Hyeok Choi, Eun Sun Lee, Jong Chul Ye, Jeong Eun Lee, Hyun Jeong Park, Byung Ihn Choi",
     "year": 2026,
