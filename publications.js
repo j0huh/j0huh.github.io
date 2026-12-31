@@ -7,6 +7,20 @@
 
 const PUBLICATIONS = [
   {
+    "title": "Active-to-Predictive Visual Recovery for Humanoid Manipulation under Persistent Camera Occlusion",
+    "authors": "Jaeyoung Huh, Seungho Yeom, Michael Yip",
+    "year": 2026,
+    "badge": "Under Review",
+    "venue": "",
+    "image": "active-to-predictive-visual-recovery.webp",
+    "remoteImage": "",
+    "remoteCaption": "",
+    "imageCaption": "",
+    "url": "",
+    "links": {}
+  },
+
+  {
     "title": "Dataset-Free Compliant Humanoid Loco-Manipulation with Dynamic Online Posture",
     "authors": "Seungho Yeom, Zhenyu Wu, Jaeyoung Huh, Diego Williams, Yuheng Zhi, Soofiyan Atar, Michael Yip",
     "year": 2026,

@@ -1310,7 +1310,8 @@ function renderPaper(paper) {
   for (const [label, href] of Object.entries(paper.links)) {
     if (href) links.append(link(label + ' ↗', href));
   }
-  content.append(link(paper.title, paper.url, 'paper-title'), authors, venue, links);
+  const title = paper.url ? link(paper.title, paper.url, 'paper-title') : element('div', 'paper-title', paper.title);
+  content.append(title, authors, venue, links);
   article.append(figure, content);
   list.append(article);
 
