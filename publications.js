@@ -25,6 +25,7 @@ const PUBLICATIONS = [
     "authors": "Seungho Yeom, Zhenyu Wu, Jaeyoung Huh, Diego Williams, Yuheng Zhi, Soofiyan Atar, Michael Yip",
     "year": 2026,
     "badge": "arXiv 2026",
+    "underReview": true,
     "venue": "",
     "awards": [
         "IROS Workshop Best Paper Award",
@@ -47,6 +48,7 @@ const PUBLICATIONS = [
     "authors": "Jaeyoung Huh, Young-Ho Kim, Ankur Kapoor, Puneet Sharma, Dorin Comaniciu",
     "year": 2026,
     "badge": "arXiv 2026",
+    "underReview": true,
     "venue": "",
     "image": "autonomous-ice-view-acquisition.webp",
     "remoteImage": "",

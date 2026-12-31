@@ -567,7 +567,7 @@ button {
   padding:2px 7px;
   flex-shrink:0;
 }
-.paper[data-kind="preprint"] .venue-badge {
+.paper[data-kind="preprint"] .venue-badge:not(.review-badge) {
   background:var(--card);
   color:var(--muted);
 }
@@ -1293,6 +1293,9 @@ function renderPaper(paper) {
   const badge = element('span', 'venue-badge', paper.badge);
   badge.title = paper.venue || "";
   venue.append(badge);
+  if (paper.underReview) {
+    venue.append(element('span', 'venue-badge review-badge', 'Under Review'));
+  }
   
   if (paper.venue) {
       venue.append(document.createTextNode(paper.venue));
